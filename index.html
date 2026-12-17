@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="慢读 SlowRead，点词查义、整句精读、收藏原句，再用记忆卡复习。支持导入自己的英文文章和带文字层的 PDF。">
+    <meta name="referrer" content="no-referrer">
+    <title>慢读 SlowRead · 英语阅读台</title>
+    <link rel="icon" href="./images/sprout.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./weekly.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <noscript>请启用 JavaScript 来使用书架、查词和复习功能。</noscript>
+    <div id="app">
+      <aside class="side" id="side"></aside>
+      <main id="main"></main>
+    </div>
+    <div id="mask" hidden></div>
+    <dialog id="dlg"></dialog>
+    <div id="snack" role="status" hidden></div>
+    <script>
+      if (location.protocol === 'file:') {
+        document.getElementById('main').textContent = '此版本使用浏览器模块。请按照 README 启动本地服务器，或打开已发布的 GitHub Pages 网址。'
+      }
+    </script>
+  </body>
+</html>

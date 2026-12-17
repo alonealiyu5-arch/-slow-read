@@ -1,0 +1,11 @@
+{
+  "name": "slowread",
+  "version": "1.3.0",
+  "private": true,
+  "description": "慢读 · 支持公共周刊和个人 PDF 导入的英语精读与间隔复习工具",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check.js && node tests/weekly.js && node tests/catalog.js",
+    "build": "node scripts/build.mjs"
+  }
+}

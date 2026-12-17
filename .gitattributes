@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+vendor/*.js linguist-vendored=true -diff
+icons.js linguist-generated=true

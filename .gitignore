@@ -1,0 +1,30 @@
+# Personal documents and study data
+*.pdf
+*.epub
+english_reading_desk*.html
+SlowRead-*.json
+backups/
+private/
+imports/
+*.zip
+*.tar.gz
+
+# Credentials and machine-specific state
+.env
+.env.*
+*.key
+*.pem
+.openai/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+playwright-report/
+test-results/
+
+# Generated Pages outputs
+dist/
+preview-*/
+pages-build-*/
+__pycache__/
